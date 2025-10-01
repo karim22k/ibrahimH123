@@ -1,0 +1,5 @@
+{
+  "name": "MedTerm Explainer",
+  "description": "An AI-powered web application that breaks down complex medical terminology into its component parts (prefix, root, suffix) and provides clear explanations for each, helping students and professionals understand medical language more easily.",
+  "requestFramePermissions": []
+}
